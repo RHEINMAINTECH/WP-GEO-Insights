@@ -4,6 +4,8 @@
 [![PHP Version](https://img.shields.io/badge/PHP-7.4+-777bb4.svg)](https://www.php.net/)
 [![License](https://img.shields.io/badge/License-GPL%20v2-blue.svg)](LICENSE.txt)
 
+![WP GEO-Insights Dashboard](docs/screenshots/WP-GEO-Insights-Dashboard.jpg)
+
 **WP GEO-Insights** is the definitive WordPress plugin for **Generative Engine Optimization (GEO)**. As search evolves from traditional blue links to AI-generated answers (Google SGE, Perplexity, OpenAI Search), your website needs more than traditional SEO. This plugin provides the tools to ensure LLMs can discover, crawl, and accurately cite your content.
 
 ## Key Features
@@ -34,4 +36,4 @@
 - (Optional) API Keys for OpenAI, Anthropic, or Google Vertex AI for research features.
 
 ---
-© 2025 RheinMainTech GmbH. All rights reserved.
+© 2026 RheinMainTech GmbH. All rights reserved.
