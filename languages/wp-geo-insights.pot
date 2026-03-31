@@ -1,0 +1,871 @@
+
+# WP GEO-Insights Translation Template
+# Copyright (C) 2024 RheinMainTech GmbH
+# This file is distributed under the GPL v2 or later.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: WP GEO-Insights 1.0.0\n"
+"POT-Creation-Date: 2024-01-01 12:00+0000\n"
+"PO-Revision-Date: 2024-01-01 12:00+0000\n"
+"Last-Translator: FULL NAME <email@example.com>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: WP GEO-Insights 1.0.0\n"
+"X-Domain: wp-geo-insights\n"
+
+#: wp-geo-insights.php:10
+msgid "WP GEO-Insights"
+msgstr ""
+
+#: wp-geo-insights.php:11
+msgid "Optimize your website for Generative Engine Optimization (GEO). Enhance AI discoverability, manage llm.txt, and improve LLM indexing."
+msgstr ""
+
+#: includes/class-wp-geo-core.php:95
+msgid "GEO Insights"
+msgstr ""
+
+#: includes/class-wp-geo-core.php:103
+msgid "llm.txt Manager"
+msgstr ""
+
+#: includes/class-wp-geo-core.php:112
+msgid "AI Research"
+msgstr ""
+
+#: includes/class-wp-geo-core.php:121
+msgid "On-Page GEO"
+msgstr ""
+
+#: includes/class-wp-geo-core.php:130
+msgid "Knowledge Graph"
+msgstr ""
+
+#: includes/class-wp-geo-core.php:139
+msgid "Settings"
+msgstr ""
+
+#: includes/class-wp-geo-core.php:152
+msgid "WP GEO-Insights Dashboard"
+msgstr ""
+
+#: includes/class-wp-geo-core.php:156
+msgid "Optimize your website for Generative Engine Optimization (GEO). Enhance AI discoverability and improve how LLMs understand your content."
+msgstr ""
+
+#: includes/class-wp-geo-core.php:164
+msgid "Quick Actions"
+msgstr ""
+
+#: includes/class-wp-geo-core.php:165
+msgid "Get started with GEO optimization"
+msgstr ""
+
+#: includes/class-wp-geo-core.php:169
+msgid "Setup llm.txt"
+msgstr ""
+
+#: includes/class-wp-geo-core.php:170
+msgid "Configure AI crawler directives"
+msgstr ""
+
+#: includes/class-wp-geo-core.php:175
+msgid "Run AI Audit"
+msgstr ""
+
+#: includes/class-wp-geo-core.php:176
+msgid "Analyze brand presence in LLMs"
+msgstr ""
+
+#: includes/class-wp-geo-core.php:181
+msgid "Optimize Schema"
+msgstr ""
+
+#: includes/class-wp-geo-core.php:182
+msgid "Enhance structured data markup"
+msgstr ""
+
+#: includes/class-wp-geo-core.php:187
+msgid "Configure API Keys"
+msgstr ""
+
+#: includes/class-wp-geo-core.php:188
+msgid "Set up OpenAI, Anthropic, Google"
+msgstr ""
+
+#: includes/class-wp-geo-core.php:210
+msgid "GEO Health Score"
+msgstr ""
+
+#: includes/class-wp-geo-core.php:218
+msgid "llm.txt Status"
+msgstr ""
+
+#: includes/class-wp-geo-core.php:220
+#: includes/modules/class-gllm-txt-engine.php:300
+msgid "Active"
+msgstr ""
+
+#: includes/class-wp-geo-core.php:220
+#: includes/modules/class-gllm-txt-engine.php:300
+msgid "Inactive"
+msgstr ""
+
+#: includes/class-wp-geo-core.php:225
+msgid "Schema Types Found"
+msgstr ""
+
+#: includes/class-wp-geo-core.php:246
+msgid "Great job! Your site is well optimized for GEO."
+msgstr ""
+
+#: includes/class-wp-geo-core.php:251
+msgid "Recommendations"
+msgstr ""
+
+#: includes/class-wp-geo-core.php:261
+msgid "Fix"
+msgstr ""
+
+#: includes/class-wp-geo-settings.php:23
+msgid "OpenAI"
+msgstr ""
+
+#: includes/class-wp-geo-settings.php:29
+msgid "Anthropic (Claude)"
+msgstr ""
+
+#: includes/class-wp-geo-settings.php:35
+msgid "Google (Gemini)"
+msgstr ""
+
+#: includes/class-wp-geo-settings.php:57
+msgid "WP GEO-Insights Settings"
+msgstr ""
+
+#: includes/class-wp-geo-settings.php:62
+msgid "AI Model Configuration"
+msgstr ""
+
+#: includes/class-wp-geo-settings.php:65
+msgid "Default Provider"
+msgstr ""
+
+#: includes/class-wp-geo-settings.php:79
+msgid "Temperature"
+msgstr ""
+
+#: includes/class-wp-geo-settings.php:83
+msgid "Controls randomness (0 = precise, 1 = creative)"
+msgstr ""
+
+#: includes/class-wp-geo-settings.php:89
+msgid "API Keys"
+msgstr ""
+
+#: includes/class-wp-geo-settings.php:90
+msgid "Enter your API keys for each provider. Keys are encrypted before storage."
+msgstr ""
+
+#: includes/class-wp-geo-settings.php:96
+msgid "API Key"
+msgstr ""
+
+#: includes/class-wp-geo-settings.php:103
+msgid "✓ Configured"
+msgstr ""
+
+#: includes/class-wp-geo-settings.php:105
+msgid "Not configured"
+msgstr ""
+
+#: includes/class-wp-geo-settings.php:110
+msgid "Test Connection"
+msgstr ""
+
+#: includes/class-wp-geo-settings.php:120
+msgid "llm.txt Configuration"
+msgstr ""
+
+#: includes/class-wp-geo-settings.php:123
+msgid "Enable llm.txt"
+msgstr ""
+
+#: includes/class-wp-geo-settings.php:127
+msgid "Generate llm.txt for AI crawlers"
+msgstr ""
+
+#: includes/class-wp-geo-settings.php:131
+msgid "Default Policy"
+msgstr ""
+
+#: includes/class-wp-geo-settings.php:134
+msgid "Allow All AI Crawlers"
+msgstr ""
+
+#: includes/class-wp-geo-settings.php:136
+msgid "Restrict Access (Configure Paths)"
+msgstr ""
+
+#: includes/class-wp-geo-settings.php:141
+msgid "Usage Policy Header"
+msgstr ""
+
+#: includes/class-wp-geo-settings.php:146
+msgid "Example: \"Allowed-For: Analysis only\" or \"Usage-For: Training\""
+msgstr ""
+
+#: includes/class-wp-geo-settings.php:152
+msgid "Schema.org Configuration"
+msgstr ""
+
+#: includes/class-wp-geo-settings.php:155
+msgid "Auto-inject Schema Markup"
+msgstr ""
+
+#: includes/class-wp-geo-settings.php:159
+msgid "Automatically add Organization schema to all pages"
+msgstr ""
+
+#: includes/class-wp-geo-settings.php:163
+msgid "Organization Schema Type"
+msgstr ""
+
+#: includes/class-wp-geo-settings.php:168
+msgid "Generic Organization"
+msgstr ""
+
+#: includes/class-wp-geo-settings.php:169
+msgid "Company"
+msgstr ""
+
+#: includes/class-wp-geo-settings.php:170
+msgid "Local Business"
+msgstr ""
+
+#: includes/class-wp-geo-settings.php:171
+msgid "Professional Service"
+msgstr ""
+
+#: includes/class-wp-geo-settings.php:182
+msgid "Save GEO Settings"
+msgstr ""
+
+#: includes/class-wp-geo-settings.php:185
+msgid "Reset to Defaults"
+msgstr ""
+
+#: includes/class-wp-geo-settings.php:218
+msgid "Testing..."
+msgstr ""
+
+#: includes/class-wp-geo-settings.php:222
+msgid "✓ Connection successful!"
+msgstr ""
+
+#: includes/class-wp-geo-settings.php:222
+msgid "Connection failed"
+msgstr ""
+
+#: includes/class-wp-geo-settings.php:228
+msgid "Are you sure? This will reset all settings to defaults."
+msgstr ""
+
+#: includes/class-wp-geo-settings.php:265
+msgid "Invalid API key."
+msgstr ""
+
+#: includes/modules/class-gllm-txt-engine.php:85
+msgid "Site-Name"
+msgstr ""
+
+#: includes/modules/class-gllm-txt-engine.php:150
+msgid "Content Discovery"
+msgstr ""
+
+#: includes/modules/class-gllm-txt-engine.php:159
+msgid "Content-Type"
+msgstr ""
+
+#: includes/modules/class-gllm-txt-engine.php:171
+msgid "Content-Section"
+msgstr ""
+
+#: includes/modules/class-gllm-txt-engine.php:295
+msgid "llm.txt Manager"
+msgstr ""
+
+#: includes/modules/class-gllm-txt-engine.php:302
+msgid "llm.txt Status:"
+msgstr ""
+
+#: includes/modules/class-gllm-txt-engine.php:309
+msgid "Your llm.txt file is accessible at:"
+msgstr ""
+
+#: includes/modules/class-gllm-txt-engine.php:316
+msgid "Live Preview"
+msgstr ""
+
+#: includes/modules/class-gllm-txt-engine.php:324
+msgid "Copy to Clipboard"
+msgstr ""
+
+#: includes/modules/class-gllm-txt-engine.php:327
+msgid "Open in New Tab"
+msgstr ""
+
+#: includes/modules/class-gllm-txt-engine.php:335
+msgid "Path Configuration"
+msgstr ""
+
+#: includes/modules/class-gllm-txt-engine.php:340
+msgid "Allowed Paths"
+msgstr ""
+
+#: includes/modules/class-gllm-txt-engine.php:341
+msgid "Paths that AI crawlers are allowed to access."
+msgstr ""
+
+#: includes/modules/class-gllm-txt-engine.php:355
+msgid "+ Add Path"
+msgstr ""
+
+#: includes/modules/class-gllm-txt-engine.php:359
+msgid "Denied Paths"
+msgstr ""
+
+#: includes/modules/class-gllm-txt-engine.php:360
+msgid "Paths that AI crawlers should not access."
+msgstr ""
+
+#: includes/modules/class-gllm-txt-engine.php:378
+msgid "Usage Policy"
+msgstr ""
+
+#: includes/modules/class-gllm-txt-engine.php:379
+msgid "Define how AI models can use your content."
+msgstr ""
+
+#: includes/modules/class-gllm-txt-engine.php:382
+msgid "-- Custom --"
+msgstr ""
+
+#: includes/modules/class-gllm-txt-engine.php:383
+msgid "Allow All Uses"
+msgstr ""
+
+#: includes/modules/class-gllm-txt-engine.php:384
+msgid "Analysis Only"
+msgstr ""
+
+#: includes/modules/class-gllm-txt-engine.php:385
+msgid "Training & Research"
+msgstr ""
+
+#: includes/modules/class-gllm-txt-engine.php:386
+msgid "Restrict Specific Content"
+msgstr ""
+
+#: includes/modules/class-gllm-txt-engine.php:397
+msgid "Save llm.txt Configuration"
+msgstr ""
+
+#: includes/modules/class-gllm-txt-engine.php:405
+msgid "Crawler Simulator"
+msgstr ""
+
+#: includes/modules/class-gllm-txt-engine.php:406
+msgid "Test how different AI crawlers would interpret your llm.txt file."
+msgstr ""
+
+#: includes/modules/class-gllm-txt-engine.php:469
+msgid "llm.txt configuration saved successfully!"
+msgstr ""
+
+#: includes/modules/class-gllm-txt-engine.php:505
+msgid "Crawler:"
+msgstr ""
+
+#: includes/modules/class-gllm-txt-engine.php:507
+msgid "✓ Allowed Paths:"
+msgstr ""
+
+#: includes/modules/class-gllm-txt-engine.php:511
+msgid "✓ Allowed:"
+msgstr ""
+
+#: includes/modules/class-gllm-txt-engine.php:515
+msgid "✗ Denied:"
+msgstr ""
+
+#: includes/modules/class-geo-research-audit.php:64
+msgid "No API key configured. Please configure an AI provider in settings."
+msgstr ""
+
+#: includes/modules/class-geo-research-audit.php:80
+msgid "Unknown provider specified."
+msgstr ""
+
+#: includes/modules/class-geo-research-audit.php:130
+msgid "Brand/Company Name"
+msgstr ""
+
+#: includes/modules/class-geo-research-audit.php:131
+msgid "Website URL (Optional)"
+msgstr ""
+
+#: includes/modules/class-geo-research-audit.php:139
+msgid "Run Brand Audit"
+msgstr ""
+
+#: includes/modules/class-geo-research-audit.php:154
+msgid "Content Sentiment Analysis"
+msgstr ""
+
+#: includes/modules/class-geo-research-audit.php:155
+msgid "Analyze the sentiment and AI-friendliness of your page content."
+msgstr ""
+
+#: includes/modules/class-geo-research-audit.php:160
+msgid "Competitor Comparison"
+msgstr ""
+
+#: includes/modules/class-geo-research-audit.php:161
+msgid "Compare your GEO score with competitor websites."
+msgstr ""
+
+#: includes/modules/class-geo-research-audit.php:178
+msgid "Analyzing..."
+msgstr ""
+
+#: includes/modules/class-geo-research-audit.php:188
+msgid "✓ Audit complete!"
+msgstr ""
+
+#: includes/modules/class-geo-research-audit.php:190
+msgid "Audit failed"
+msgstr ""
+
+#: includes/modules/class-geo-research-audit.php:228
+msgid "AI Knowledge Summary"
+msgstr ""
+
+#: includes/modules/class-geo-research-audit.php:235
+msgid "GEO Score:"
+msgstr ""
+
+#: includes/modules/class-geo-research-audit.php:245
+msgid "Brand Sentiment"
+msgstr ""
+
+#: includes/modules/class-geo-research-audit.php:247
+msgid "Overall Tone:"
+msgstr ""
+
+#: includes/modules/class-geo-research-audit.php:250
+msgid "Score:"
+msgstr ""
+
+#: includes/modules/class-geo-research-audit.php:256
+msgid "Recommendations"
+msgstr ""
+
+#: includes/modules/class-geo-research-audit.php:265
+msgid "Issues Identified"
+msgstr ""
+
+#: includes/modules/class-geo-research-audit.php:281
+msgid "Audit History"
+msgstr ""
+
+#: includes/modules/class-geo-research-audit.php:282
+msgid "No audits have been run yet."
+msgstr ""
+
+#: includes/modules/class-geo-research-audit.php:288
+msgid "Recent Audits"
+msgstr ""
+
+#: includes/modules/class-geo-research-audit.php:291
+msgid "Date"
+msgstr ""
+
+#: includes/modules/class-geo-research-audit.php:291
+msgid "Type"
+msgstr ""
+
+#: includes/modules/class-geo-research-audit.php:291
+msgid "Provider"
+msgstr ""
+
+#: includes/modules/class-geo-research-audit.php:291
+msgid "GEO Score"
+msgstr ""
+
+#: includes/modules/class-geo-page-enhancer.php:122
+msgid "GEO Optimization"
+msgstr ""
+
+#: includes/modules/class-geo-page-enhancer.php:133
+msgid "Optimize this content for AI understanding and citation."
+msgstr ""
+
+#: includes/modules/class-geo-page-enhancer.php:136
+msgid "AI Summary (Elevator Pitch)"
+msgstr ""
+
+#: includes/modules/class-geo-page-enhancer.php:140
+msgid "A concise 1-2 sentence summary that AI can easily cite..."
+msgstr ""
+
+#: includes/modules/class-geo-page-enhancer.php:142
+msgid "This summary is optimized for AI citation. Keep it factual and quotable."
+msgstr ""
+
+#: includes/modules/class-geo-page-enhancer.php:146
+msgid "Semantic Keywords"
+msgstr ""
+
+#: includes/modules/class-geo-page-enhancer.php:151
+msgid "entity recognition, knowledge graph, structured data"
+msgstr ""
+
+#: includes/modules/class-geo-page-enhancer.php:153
+msgid "Comma-separated semantic keywords for entity recognition."
+msgstr ""
+
+#: includes/modules/class-geo-page-enhancer.php:157
+msgid "Schema Type Override"
+msgstr ""
+
+#: includes/modules/class-geo-page-enhancer.php:160
+msgid "Default (Auto-detect)"
+msgstr ""
+
+#: includes/modules/class-geo-page-enhancer.php:163
+msgid "Article"
+msgstr ""
+
+#: includes/modules/class-geo-page-enhancer.php:164
+msgid "Blog Post"
+msgstr ""
+
+#: includes/modules/class-geo-page-enhancer.php:165
+msgid "News Article"
+msgstr ""
+
+#: includes/modules/class-geo-page-enhancer.php:166
+msgid "How-To Guide"
+msgstr ""
+
+#: includes/modules/class-geo-page-enhancer.php:167
+msgid "FAQ Page"
+msgstr ""
+
+#: includes/modules/class-geo-page-enhancer.php:168
+msgid "Product"
+msgstr ""
+
+#: includes/modules/class-geo-page-enhancer.php:169
+msgid "Service"
+msgstr ""
+
+#: includes/modules/class-geo-page-enhancer.php:170
+msgid "Recipe"
+msgstr ""
+
+#: includes/modules/class-geo-page-enhancer.php:171
+msgid "Review"
+msgstr ""
+
+#: includes/modules/class-geo-page-enhancer.php:172
+msgid "Local Business"
+msgstr ""
+
+#: includes/modules/class-geo-page-enhancer.php:179
+msgid "FAQ Data (JSON-LD)"
+msgstr ""
+
+#: includes/modules/class-geo-page-enhancer.php:183
+msgid "Enter FAQ data as JSON array for FAQPage schema."
+msgstr ""
+
+#: includes/modules/class-geo-page-enhancer.php:353
+msgid "Home"
+msgstr ""
+
+#: includes/modules/class-geo-page-enhancer.php:400
+msgid "Unknown Author"
+msgstr ""
+
+#: includes/modules/class-geo-page-enhancer.php:422
+msgid "Step 1"
+msgstr ""
+
+#: includes/modules/class-geo-page-enhancer.php:423
+msgid "First step description"
+msgstr ""
+
+#: includes/modules/class-geo-page-enhancer.php:626
+msgid "On-Page GEO Optimization"
+msgstr ""
+
+#: includes/modules/class-geo-page-enhancer.php:630
+msgid "Schema.org Status"
+msgstr ""
+
+#: includes/modules/class-geo-page-enhancer.php:636
+msgid "Schema Type"
+msgstr ""
+
+#: includes/modules/class-geo-page-enhancer.php:637
+msgid "Status"
+msgstr ""
+
+#: includes/modules/class-geo-page-enhancer.php:638
+msgid "Actions"
+msgstr ""
+
+#: includes/modules/class-geo-page-enhancer.php:643
+msgid "Organization"
+msgstr ""
+
+#: includes/modules/class-geo-page-enhancer.php:645
+#: includes/modules/class-geo-page-enhancer.php:653
+#: includes/modules/class-geo-page-enhancer.php:661
+#: includes/modules/class-geo-page-enhancer.php:669
+msgid "✓ Active"
+msgstr ""
+
+#: includes/modules/class-geo-page-enhancer.php:648
+#: includes/modules/class-geo-page-enhancer.php:675
+msgid "Configure"
+msgstr ""
+
+#: includes/modules/class-geo-page-enhancer.php:656
+#: includes/modules/class-geo-page-enhancer.php:664
+msgid "Auto-generated"
+msgstr ""
+
+#: includes/modules/class-geo-page-enhancer.php:671
+msgid "Article/BlogPosting"
+msgstr ""
+
+#: includes/modules/class-geo-page-enhancer.php:672
+msgid "Edit Posts"
+msgstr ""
+
+#: includes/modules/class-geo-page-enhancer.php:688
+msgid "Content Optimization Status"
+msgstr ""
+
+#: includes/modules/class-geo-page-enhancer.php:711
+msgid "Missing AI Summaries"
+msgstr ""
+
+#: includes/modules/class-geo-page-enhancer.php:713
+msgid "Posts that need AI-friendly summaries"
+msgstr ""
+
+#: includes/modules/class-geo-page-enhancer.php:717
+msgid "Missing Semantic Keywords"
+msgstr ""
+
+#: includes/modules/class-geo-page-enhancer.php:719
+msgid "Posts without semantic keyword data"
+msgstr ""
+
+#: includes/modules/class-geo-page-enhancer.php:726
+msgid "Schema Validator"
+msgstr ""
+
+#: includes/modules/class-geo-page-enhancer.php:727
+msgid "Test your schema markup for errors and optimization opportunities."
+msgstr ""
+
+#: includes/modules/class-geo-page-enhancer.php:731
+msgid "Enter a URL to validate"
+msgstr ""
+
+#: includes/modules/class-geo-page-enhancer.php:733
+msgid "Validate Schema"
+msgstr ""
+
+#: includes/modules/class-geo-page-enhancer.php:740
+msgid "Bulk Optimization"
+msgstr ""
+
+#: includes/modules/class-geo-page-enhancer.php:741
+msgid "Apply GEO optimizations to multiple posts at once."
+msgstr ""
+
+#: includes/modules/class-geo-page-enhancer.php:744
+msgid "Generate AI Summaries"
+msgstr ""
+
+#: includes/modules/class-geo-page-enhancer.php:747
+msgid "Extract Keywords"
+msgstr ""
+
+#: includes/modules/class-geo-page-enhancer.php:772
+msgid "Validating..."
+msgstr ""
+
+#: includes/modules/class-geo-page-enhancer.php:792
+msgid "Invalid URL provided."
+msgstr ""
+
+#: includes/modules/class-geo-page-enhancer.php:802
+msgid "Could not fetch the URL."
+msgstr ""
+
+#: includes/modules/class-geo-page-enhancer.php:825
+msgid "No schema markup found on this page."
+msgstr ""
+
+#: includes/modules/class-geo-page-enhancer.php:830
+msgid "Schemas Found:"
+msgstr ""
+
+#: includes/modules/class-geo-page-enhancer.php:837
+msgid "Test on Google Rich Results Test"
+msgstr ""
+
+#: includes/modules/class-geo-knowledge-graph.php:102
+msgid "Mentioned in: %s"
+msgstr ""
+
+#: includes/modules/class-geo-knowledge-graph.php:215
+msgid "Knowledge Graph & Entity Management"
+msgstr ""
+
+#: includes/modules/class-geo-knowledge-graph.php:219
+msgid "Graph Statistics"
+msgstr ""
+
+#: includes/modules/class-geo-knowledge-graph.php:222
+msgid "Total Entities"
+msgstr ""
+
+#: includes/modules/class-geo-knowledge-graph.php:226
+msgid "Entity Types"
+msgstr ""
+
+#: includes/modules/class-geo-knowledge-graph.php:230
+msgid "Graph Score"
+msgstr ""
+
+#: includes/modules/class-geo-knowledge-graph.php:238
+msgid "Entity Types Breakdown"
+msgstr ""
+
+#: includes/modules/class-geo-knowledge-graph.php:244
+msgid "Type"
+msgstr ""
+
+#: includes/modules/class-geo-knowledge-graph.php:245
+msgid "Count"
+msgstr ""
+
+#: includes/modules/class-geo-knowledge-graph.php:246
+msgid "Total Citations"
+msgstr ""
+
+#: includes/modules/class-geo-knowledge-graph.php:247
+msgid "Actions"
+msgstr ""
+
+#: includes/modules/class-geo-knowledge-graph.php:254
+msgid "View"
+msgstr ""
+
+#: includes/modules/class-geo-knowledge-graph.php:262
+msgid "No entities have been indexed yet."
+msgstr ""
+
+#: includes/modules/class-geo-knowledge-graph.php:269
+msgid "Knowledge Graph Visualization"
+msgstr ""
+
+#: includes/modules/class-geo-knowledge-graph.php:270
+msgid "Visual representation of your site's entity relationships."
+msgstr ""
+
+#: includes/modules/class-geo-knowledge-graph.php:275
+msgid "Graph visualization would render here with a JavaScript library like D3.js or Vis.js"
+msgstr ""
+
+#: includes/modules/class-geo-knowledge-graph.php:277
+msgid "Add entities to see the knowledge graph visualization."
+msgstr ""
+
+#: includes/modules/class-geo-knowledge-graph.php:283
+msgid "Entity Management"
+msgstr ""
+
+#: includes/modules/class-geo-knowledge-graph.php:287
+msgid "Add New Entity"
+msgstr ""
+
+#: includes/modules/class-geo-knowledge-graph.php:290
+msgid "Entity name"
+msgstr ""
+
+#: includes/modules/class-geo-knowledge-graph.php:296
+msgid "Add Entity"
+msgstr ""
+
+#: includes/modules/class-geo-knowledge-graph.php:306
+msgid "Export & Import"
+msgstr ""
+
+#: includes/modules/class-geo-knowledge-graph.php:309
+msgid "Export Entities (JSON)"
+msgstr ""
+
+#: includes/modules/class-geo-knowledge-graph.php:313
+msgid "Export your knowledge graph for backup or use on another site."
+msgstr ""
+
+#: includes/modules/class-geo-knowledge-graph.php:365
+msgid "Failed to add entity."
+msgstr ""
+
+#: includes/modules/class-geo-knowledge-graph.php:374
+msgid "No entities found."
+msgstr ""
+
+#: includes/modules/class-geo-knowledge-graph.php:392
+#: includes/modules/class-geo-knowledge-graph.php:411
+msgid "Name"
+msgstr ""
+
+#: includes/modules/class-geo-knowledge-graph.php:393
+#: includes/modules/class-geo-knowledge-graph.php:412
+msgid "Type"
+msgstr ""
+
+#: includes/modules/class-geo-knowledge-graph.php:394
+#: includes/modules/class-geo-knowledge-graph.php:413
+msgid "Citations"
+msgstr ""
+
+#: includes/modules/class-geo-knowledge-graph.php:414
+msgid "Updated"
+msgstr ""
+
+#: includes/modules/class-geo-knowledge-graph.php:428
+msgid "No entities found. Add semantic keywords to your posts to build the knowledge graph."
+msgstr ""
+
+#. translators: Plugin Name
+msgid "WP GEO-Insights"
+msgstr ""
+
+#. translators: Plugin Description
+msgid "Optimize your website for Generative Engine Optimization (GEO). Enhance AI discoverability, manage llm.txt, and improve LLM indexing."
+msgstr ""
